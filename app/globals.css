@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+
+:root {
+  --background: #f3f3ef;
+  --foreground: #12181f;
+  --card: #ffffff;
+  --card-foreground: #12181f;
+  --primary: #1d4b3c;
+  --primary-foreground: #f3f3ef;
+  --accent: #e2b33c;
+  --accent-foreground: #12181f;
+  --muted: #e6e5df;
+  --muted-foreground: #5b6168;
+  --border: #d6d5ce;
+  --ring: #1d4b3c;
+  --destructive: #b3261e;
+  --radius: 0.25rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-ring: var(--ring);
+  --color-destructive: var(--destructive);
+  --radius-sm: calc(var(--radius) - 2px);
+  --radius-md: var(--radius);
+  --radius-lg: calc(var(--radius) + 2px);
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-heading: var(--font-archivo), system-ui, sans-serif;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
