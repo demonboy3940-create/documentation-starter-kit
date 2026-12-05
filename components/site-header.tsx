@@ -1,20 +1,23 @@
+import Image from 'next/image'
 import Link from 'next/link'
 
 const links = [
   { href: '/#catalogue', label: 'Catalogue' },
+  { href: '/#about', label: 'About' },
   { href: '/#services', label: 'Services' },
   { href: '/brochure', label: 'Brochure' },
 ]
 
 export function Logo() {
   return (
-    <Link href="/" className="flex items-center gap-2" aria-label="Squarify home">
-      <span
-        aria-hidden="true"
-        className="flex size-7 items-center justify-center border-2 border-primary"
-      >
-        <span className="size-2.5 bg-accent" />
-      </span>
+    <Link href="/" className="flex items-center gap-3" aria-label="Squarify home">
+      <Image
+        src="/images/squarify-logo.jpg"
+        alt=""
+        width={80}
+        height={80}
+        className="size-10 object-cover"
+      />
       <span className="font-heading text-xl font-extrabold tracking-tight">Squarify</span>
     </Link>
   )

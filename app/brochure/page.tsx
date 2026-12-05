@@ -25,8 +25,8 @@ export default function BrochurePage() {
               Flats, shops, houses and land
             </h1>
             <p className="mt-3 max-w-xl text-pretty leading-relaxed text-muted-foreground">
-              Your consultant for all residential and commercial needs. Quote the reference number
-              when you get in touch.
+              Your Kolkata consultant for all residential and commercial needs. All prices are in
+              Indian rupees. Quote the reference number when you get in touch.
             </p>
           </div>
           <PrintButton />
@@ -61,7 +61,7 @@ export default function BrochurePage() {
                         {property.location}
                         {' / '}
                         {formatArea(property)}
-                        {property.beds ? ` / ${property.beds} bed` : ''}
+                        {property.beds ? ` / ${property.beds} BHK` : ''}
                         {property.baths ? ` / ${property.baths} bath` : ''}
                       </p>
                       <p className="mt-1 text-pretty text-sm leading-relaxed">{property.blurb}</p>
@@ -81,7 +81,7 @@ export default function BrochurePage() {
           <Link href="/#contact" className="font-semibold text-primary underline">
             the contact form
           </Link>{' '}
-          or call +1 (555) 010-2040.
+          or call +91 98300 00000.
         </p>
       </main>
       <SiteFooter />

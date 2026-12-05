@@ -10,18 +10,18 @@ const archivo = Archivo({
 })
 
 export const metadata: Metadata = {
-  title: 'Squarify | Flats, shops, houses and land',
+  title: 'Squarify | Real estate consultants in Kolkata',
   description:
-    'Squarify is your property consultant for every residential and commercial need. Browse our catalogue of flats, shops, houses and land, or download the brochure.',
+    'Squarify is a Kolkata real estate consultancy for every residential and commercial need. Browse flats, shops, houses and land, or download the brochure.',
 }
 
 export const viewport: Viewport = {
-  themeColor: '#1d4b3c',
+  themeColor: '#14284f',
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" className={`${inter.variable} ${archivo.variable} bg-background`}>
+    <html lang="en-IN" className={`${inter.variable} ${archivo.variable} bg-background`}>
       <body>{children}</body>
     </html>
   )

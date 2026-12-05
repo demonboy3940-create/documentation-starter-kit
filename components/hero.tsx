@@ -17,14 +17,14 @@ export function Hero() {
 
       <div className="mx-auto flex min-h-[34rem] max-w-6xl flex-col justify-end px-4 pb-14 pt-24 sm:px-6 md:min-h-[40rem] md:pb-20">
         <p className="mb-4 text-sm font-semibold uppercase tracking-widest text-accent">
-          Property consultants
+          Property consultants in Kolkata
         </p>
         <h1 className="max-w-2xl text-balance font-heading text-4xl font-extrabold leading-tight tracking-tight text-primary-foreground sm:text-5xl md:text-6xl">
           Flats, shops, houses and land. All in one catalogue.
         </h1>
         <p className="mt-5 max-w-xl text-pretty text-lg leading-relaxed text-primary-foreground/85">
-          Squarify is your consultant for all your residential and commercial needs. Browse what is
-          available, or take the full brochure with you.
+          Squarify is your Kolkata consultant for all your residential and commercial needs. Browse
+          what is available, or take the full brochure with you.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Link

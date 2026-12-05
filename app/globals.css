@@ -5,14 +5,14 @@
   --foreground: #12181f;
   --card: #ffffff;
   --card-foreground: #12181f;
-  --primary: #1d4b3c;
+  --primary: #14284f;
   --primary-foreground: #f3f3ef;
-  --accent: #e2b33c;
+  --accent: #c9a24a;
   --accent-foreground: #12181f;
   --muted: #e6e5df;
   --muted-foreground: #5b6168;
   --border: #d6d5ce;
-  --ring: #1d4b3c;
+  --ring: #14284f;
   --destructive: #b3261e;
   --radius: 0.25rem;
 }

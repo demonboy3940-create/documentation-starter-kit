@@ -10,6 +10,9 @@ export function SiteFooter() {
           <Link href="/#catalogue" className="hover:text-foreground">
             Catalogue
           </Link>
+          <Link href="/#about" className="hover:text-foreground">
+            About
+          </Link>
           <Link href="/brochure" className="hover:text-foreground">
             Brochure
           </Link>
@@ -18,7 +21,7 @@ export function SiteFooter() {
           </Link>
         </nav>
         <p className="text-sm text-muted-foreground">
-          &copy; {new Date().getFullYear()} Squarify. All rights reserved.
+          &copy; {new Date().getFullYear()} Squarify, Kolkata. All rights reserved.
         </p>
       </div>
     </footer>

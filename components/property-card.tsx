@@ -42,7 +42,7 @@ export function PropertyCard({ property }: { property: Property }) {
             <div className="flex items-center gap-1.5">
               <BedDouble className="size-4 text-primary" aria-hidden="true" />
               <dt className="sr-only">Bedrooms</dt>
-              <dd>{property.beds} bed</dd>
+              <dd>{property.beds} BHK</dd>
             </div>
           ) : null}
           {property.baths ? (

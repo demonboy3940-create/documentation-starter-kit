@@ -2,6 +2,7 @@ import { Mail, MapPin, Phone } from 'lucide-react'
 import { SiteHeader } from '@/components/site-header'
 import { Hero } from '@/components/hero'
 import { Catalogue } from '@/components/catalogue'
+import { About } from '@/components/about'
 import { Services } from '@/components/services'
 import { ContactForm } from '@/components/contact-form'
 import { SiteFooter } from '@/components/site-footer'
@@ -22,6 +23,7 @@ export default async function HomePage({
       <main>
         <Hero />
         <Catalogue />
+        <About />
         <Services />
 
         <section id="contact" className="scroll-mt-16 py-16 md:py-24">
@@ -41,7 +43,7 @@ export default async function HomePage({
               <ul className="mt-8 flex flex-col gap-4 text-sm">
                 <li className="flex items-center gap-3">
                   <Phone className="size-4 text-primary" aria-hidden="true" />
-                  <span>+1 (555) 010-2040</span>
+                  <span>+91 98300 00000</span>
                 </li>
                 <li className="flex items-center gap-3">
                   <Mail className="size-4 text-primary" aria-hidden="true" />
@@ -49,7 +51,7 @@ export default async function HomePage({
                 </li>
                 <li className="flex items-center gap-3">
                   <MapPin className="size-4 text-primary" aria-hidden="true" />
-                  <span>12 Market Street, Central District</span>
+                  <span>Park Street, Kolkata, West Bengal 700016</span>
                 </li>
               </ul>
             </div>
